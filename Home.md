@@ -1,9 +1,10 @@
 # Welcome to the libuvc wiki!
 
+## About libuvc
+libuvc is a cross-platform library for USB video devices, built atop libusb. It enables fine-grained control over USB video devices exporting the standard USB Video Class (UVC) interface, enabling developers to write drivers for previously unsupported devices, or just access UVC devices in a generic fashion.
+
 ## Link to libusb FAQ:
 https://github.com/libusb/libusb/wiki/FAQ
-
-### https://github.com/libusb/libusb/wiki/FAQ#how-can-i-run-libusb-applications-under-macos-if-there-is-already-a-kernel-extension-installed-for-the-device-and-claim-exclusive-access
 
 **How can I run libusb applications under macOS if there is already a kernel extension installed for the device and claim exclusive access?**
 
